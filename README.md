@@ -47,16 +47,5 @@ Created an interactive tool to explore human anatomy with visual explanations. U
 ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=flat&logo=react) 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) 
 
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Savn-says&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Savn-says&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Savn-says&color=blue" />
-</p>
+ 
  

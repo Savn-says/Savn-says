@@ -1,4 +1,4 @@
-#  About Me:
+#  About Me:  ![](https://komarev.com/ghpvc/?username=Savn-says&color=blue)
 Hi I'm Savn
 I’m a Computer Science engineering student passionate about building real world systems and understanding how things work under the hood. I have a strong foundation in Data Structures & Algorithms (DSA) and enjoy solving problems efficiently.
 
@@ -28,10 +28,8 @@ Created an interactive tool to explore human anatomy with visual explanations. U
 
 # 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) 
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) 
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) 
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) 
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) 
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) 
@@ -44,21 +42,21 @@ Created an interactive tool to explore human anatomy with visual explanations. U
 ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=white) 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) 
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) 
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) 
 ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=flat&logo=react) 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) 
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white)
 
 # 📊 GitHub Stats:
- # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Savn-says&show_icons=true&theme=tokyonight)
-![](https://streak-stats.demolab.com?user=Savn-says&theme=tokyonight)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Savn-says&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Savn-says&show_icons=true&theme=tokyonight" />
+</p>
 
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Savn-says&layout=compact&theme=tokyonight" />
+</p>
 
-![](https://komarev.com/ghpvc/?username=Savn-says&color=blue)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Savn-says&color=blue" />
+</p>
+ 

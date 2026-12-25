@@ -1,51 +1,176 @@
-#  About Me:  ![](https://komarev.com/ghpvc/?username=Savn-says&color=blue)
-Hi I'm Savn
-I’m a Computer Science engineering student passionate about building real world systems and understanding how things work under the hood. I have a strong foundation in Data Structures & Algorithms (DSA) and enjoy solving problems efficiently.
+# Hi, I'm Savn! 👋
 
-I’m also exploring Machine Learning (ML) and developing an interest in Reverse Engineering, where I dive into low-level system behavior and software internals.
+![Profile Views](https://komarev.com/ghpvc/?username=Savn-says&color=blue)
 
-I enjoy creating practical tools and interactive visualizations that simplify complex concepts and provide deeper insight into how systems operate.
+I'm a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about building practical software systems and exploring intelligent technologies.
 
-## 🚀 Projects:
+My interests lie at the intersection of **Artificial Intelligence, Machine Learning, Full-Stack Development, and Explainable AI**. I enjoy turning ideas into working applications, experimenting with machine learning models, and understanding the engineering behind reliable systems.
 
-📍 **Location Notifier (Geo-Fence System)**  
-**Tech:** React, Node.js, Express, Leaflet, Web Push API  
-Built a real-time geo-tracking system that triggers push notifications when users enter or exit custom-defined boundaries. Implemented smart location polling, dwell-time detection, and offline queue handling for reliable alerts even under unstable network conditions.
-
-🔐 **Role-Based Access Control System (RBAC)**  
-**Tech:** Node.js, Express, MongoDB, JWT  
-Developed a secure backend system implementing role-based authentication and authorization. Supports multiple user roles (Admin, User, etc.), protected routes, token-based session handling, and scalable permission management for real-world applications.
-
-🧠 **Human Anatomy Explainer (Interactive Visualizer)**  
-**Tech:** React, Three.js / Canvas, JavaScript  
-Created an interactive tool to explore human anatomy with visual explanations. Users can navigate body systems, view layered structures, and understand complex biological concepts through intuitive UI and dynamic rendering.
+I also enjoy problem-solving, exploring software internals, and working on research-driven projects that address real-world challenges.
 
 ---
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/savnmandeep-kaur-112095295/) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:savnmandeepkaur@gmail.com) 
+## 🚀 Featured Projects
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) 
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) 
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) 
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) 
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) 
-![Context-API](https://img.shields.io/badge/Context--Api-000000?style=flat&logo=react) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) 
+### 1. 📋 [Kanban Project Management System](https://github.com/Savn-says/Kanban-Project-management-)
 
- 
- 
+**Tech Stack:** React, Vite, Node.js, Express.js, PostgreSQL, Tailwind CSS
+
+A full-stack Trello-style project management application designed to organize tasks and streamline workflows.
+
+- Multiple project boards with customizable lists and cards.
+- Drag-and-drop task and list management.
+- Task labels, priorities, checklists, due dates, and activity tracking.
+- REST API integration with PostgreSQL for persistent data storage.
+- Responsive interface with dark and light themes.
+- Deployed using Vercel, Render, and Neon PostgreSQL.
+
+### 2. 🧹 [CleanSheet – AI-Powered Spreadsheet Cleaning](https://github.com/Savn-says/CleanSheet)
+
+**Tech Stack:** React, TypeScript, TanStack Start, Tailwind CSS, Google Gemini API
+
+An AI-powered spreadsheet cleaning application that simplifies data preparation by identifying inconsistencies and recommending corrections.
+
+- CSV upload and interactive data preview.
+- Detection of duplicate records and missing values.
+- Identification of inconsistent date formats and name variations.
+- Gemini-powered column name standardization suggestions.
+- Human-in-the-loop workflow to approve or reject suggested changes.
+- Undo functionality, cleaned CSV export, and change logs.
+
+[Live Demo](https://cleansheets-nine.vercel.app)
+
+### 3. 📍 [Location Notifier – Geo-Fence System](https://github.com/Savn-says/fence-it)
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB, Leaflet, Web Push API
+
+A real-time location tracking application that triggers browser push notifications when users enter or exit predefined geographical boundaries.
+
+- Interactive maps with circular and polygonal geo-fence creation.
+- Real-time location tracking and event logging.
+- Push notifications using the Web Push API.
+- Intelligent location polling with accuracy-based radius adjustment.
+- Dwell-time detection to minimize false notifications.
+- Offline location update queuing and synchronization.
+
+### 4. 🧠 [Explainable AI for Skin Lesion Classification](https://github.com/Savn-says/skin-lesion-xai-audit)
+
+**Tech Stack:** Python, PyTorch, VGG16, Grad-CAM, LIME, SHAP, LRP, Captum
+
+A research-oriented project investigating deep learning reliability and interpretability in six-class skin lesion image classification.
+
+- Developed a deep learning classification pipeline using VGG16.
+- Conducted perceptual-hashing-based near-duplicate detection and data leakage audits.
+- Implemented group-aware dataset splitting.
+- Compared four Explainable AI techniques: Grad-CAM, LIME, SHAP, and Layer-wise Relevance Propagation.
+- Evaluated explanation faithfulness, robustness, computational cost, and agreement.
+- Achieved 97.34% test accuracy and 0.9729 macro F1-score in the documented experiment.
+
+**Research:** Accepted at ICMLANT 2026.
+
+### 5. 📰 [AI-Driven News Summarization & Political Bias Analysis](https://github.com/Savn-says/news-summary-bias-shift-analysis)
+
+**Tech Stack:** Python, BERT, BART, T5, Pegasus, Hugging Face Transformers
+
+A research project investigating whether transformer-based news summarization models preserve the political orientation of original news articles.
+
+- Fine-tuned a BERT-based political bias classification model.
+- Evaluated BART, T5, and Pegasus for automatic news summarization.
+- Analyzed ideological shifts between original articles and generated summaries.
+- Identified trigger sentences associated with ideological reassignment.
+- Developed sentence injection, prefix conditioning, and hybrid bias correction strategies.
+- Improved ideological preservation from 34.5% to 93.8% in the reported experiments.
+
+**Research:** Accepted at ICDAM 2026.
+
+---
+
+## 🔧 Other Projects
+
+### 🔐 [Role-Based Access Control System (RBAC)](https://github.com/Savn-says/rbac-mern-project)
+
+**Tech Stack:** React, Vite, Node.js, Express.js, MongoDB, JWT
+
+A MERN-based authentication and authorization application implementing role-based access control.
+
+- Three user roles: Admin, Editor, and Viewer.
+- JWT authentication with refresh token rotation.
+- Role-based route protection and ownership-based authorization.
+- Password hashing, input validation, and rate limiting.
+- Dockerized development environment.
+
+### 🫀 [Anatomy Insight – Interactive Human Anatomy Platform](https://github.com/Savn-says/Casestudy-Human-Anatomy)
+
+**Tech Stack:** React, JavaScript, Three.js, Material UI, Bootstrap
+
+An interactive educational platform for exploring human anatomy through visual learning.
+
+- Interactive 3D human anatomy models.
+- Detailed explanations of body systems and organs.
+- Interactive anatomy quizzes.
+- Educational articles and learning resources.
+
+---
+
+## 💻 Technical Skills
+
+**Programming Languages**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**AI / Machine Learning / Research**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+**Explainable AI & NLP:** Grad-CAM, LIME, SHAP, LRP, BERT, BART, T5, Pegasus, Hugging Face Transformers
+
+**Web Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+
+**Databases & Tools**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+
+**Core Computer Science:** Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks.
+
+---
+
+## 📚 Research & Publications
+
+Interested in exploring the intersection of AI, responsible machine learning, and real-world applications.
+
+- **AI-Driven News Summarization and Political Bias Analysis** – Accepted, ICDAM 2026.
+- **Auditing Deep Skin-Lesion Classifiers: A Quantitative Comparison of Grad-CAM, LIME, SHAP and LRP with Shortcut-Learning and Data-Leakage Diagnostics** – Accepted, ICMLANT 2026.
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/savnmandeep-kaur-112095295/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Savn-says)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:savnmandeepkaur@gmail.com)
+
+---
+
+*Building, learning, experimenting, and exploring the possibilities of technology.* 🚀

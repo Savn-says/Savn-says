@@ -68,7 +68,7 @@ A research-oriented project investigating deep learning reliability and interpre
 
 **Research:** Accepted at ICMLANT 2026.
 
-### 5. 📰 [AI-Driven News Summarization & Political Bias Analysis](https://github.com/Savn-says/news-summary-bias-shift-analysis)
+### 5. 📰 [AI-Driven News Summarization and Bias Detection Using Transformers](https://github.com/Savn-says/news-summary-bias-shift-analysis)
 
 **Tech Stack:** Python, BERT, BART, T5, Pegasus, Hugging Face Transformers
 
@@ -160,7 +160,7 @@ An interactive educational platform for exploring human anatomy through visual l
 
 Interested in exploring the intersection of AI, responsible machine learning, and real-world applications.
 
-- **AI-Driven News Summarization and Political Bias Analysis** – Accepted, ICDAM 2026.
+- **AI-Driven News Summarization and Bias Detection Using Transformers** – Accepted, ICDAM 2026.
 - **Auditing Deep Skin-Lesion Classifiers: A Quantitative Comparison of Grad-CAM, LIME, SHAP and LRP with Shortcut-Learning and Data-Leakage Diagnostics** – Accepted, ICMLANT 2026.
 
 ---
@@ -169,7 +169,7 @@ Interested in exploring the intersection of AI, responsible machine learning, an
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/savnmandeep-kaur-112095295/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Savn-says)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:savnmandeepkaur@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:savndeepgrewal@gmail.com)
 
 ---
 
